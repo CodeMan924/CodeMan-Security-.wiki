@@ -1,0 +1,6 @@
+Go to https://github.com/CodeMan924/CodeMan-Security-/releases/tag/1.0.1 or newer version - if there- and download the ZIP File. Once downloaded extract and open a file inside called CodeManSecurity.exe and open.
+You may run into errors like Windows telling you that it may be a virus and will not let you run it. Here is the exact reason and the fix:Google and other companies pay a lot of money to be a verified creator. If you don't pay that sum however, you will be a unverified creator. This is not just a few dollars we are talking about. It's around 200$ to 400$ per year. Due to this I do not pay which is why you see me as unverfied. 
+
+The fix:
+Windows Blue Popup & Smart Control
+If you have the Windows blue popup you can click on More info... button and then clicked on run anyway. If you see the smart control feature you will have to go to Powershell as Adminstator, navigate to where you placed the folder and run this command: Unblock-File -Path .\CodeManSecurity.exe This should fix the error you are hitting loading you into the app if you try again and run the program. 
